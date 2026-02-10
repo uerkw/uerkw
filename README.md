@@ -9,6 +9,7 @@ I tend to ship with tools such as:
   - **TanStack Start**, or
   - **React Router (Remix)**
 - **TailwindCSS**
+- **EffectTS** (where possible!)
 - and other eco-system packages.
 
 What do I like to build?
